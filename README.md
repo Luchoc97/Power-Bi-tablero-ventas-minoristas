@@ -38,7 +38,3 @@ A través de este dashboard se busca:
 ## Vista previa del proyecto
 
 El repositorio incluye capturas de pantalla del dashboard y el archivo `.pbix` para consultar su estructura y explorar las visualizaciones desde Power BI Desktop.
-
----
-
-*Proyecto desarrollado con fines de aprendizaje y demostración de habilidades en análisis de datos, inteligencia de negocios y visualización de información.*
